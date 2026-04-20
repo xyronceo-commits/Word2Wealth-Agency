@@ -1,0 +1,98 @@
+{
+  "site": {
+    "name": "Word2Wealth Agency",
+    "tagline": "We Don't Just Build Websites. We Build Money Machines.",
+    "url": "https://word2wealth.netlify.app",
+    "themeColor": "#C9A84C"
+  },
+  "contact": {
+    "phone": "09036733247",
+    "whatsappUrl": "https://wa.me/2349036733247",
+    "instagram": "@word2wealthagency",
+    "instagramUrl": "https://instagram.com/word2wealthagency"
+  },
+  "seo": {
+    "title": "Word2Wealth Agency — We Build Money Machines",
+    "description": "Nigeria's premier web agency. Professional websites, apps, e-commerce and security. From ₦150k to ₦3M+. Results guaranteed.",
+    "keywords": "web design Nigeria, website agency Osun, app development Nigeria, e-commerce Nigeria, Word2Wealth Agency"
+  },
+  "stats": [
+    { "value": "50+",  "label": "Projects Delivered" },
+    { "value": "98%",  "label": "Client Satisfaction" },
+    { "value": "7",    "label": "Days Avg. Delivery" },
+    { "value": "24/7", "label": "WhatsApp Support" }
+  ],
+  "services": [
+    { "icon": "🌐", "name": "Website Design",    "desc": "Clean, fast, conversion-focused websites that make you look premium and rank on Google.", "from": "₦150,000" },
+    { "icon": "🛒", "name": "E-Commerce Stores", "desc": "Full stores with Paystack, Flutterwave, inventory and everything you need to sell online.", "from": "₦300,000" },
+    { "icon": "📱", "name": "App Development",   "desc": "Custom web and mobile apps. Scalable, reliable, built for your exact business workflow.", "from": "₦1,500,000" },
+    { "icon": "🔒", "name": "Web Security",      "desc": "SSL, malware removal, firewall setup and ongoing monitoring. Protect what you built.", "from": "₦50,000/yr" },
+    { "icon": "🌍", "name": "Domain Resale",     "desc": "We source and register the perfect domain. Quick, clean, no stress.", "from": "₦20,000" },
+    { "icon": "📈", "name": "SEO & Growth",      "desc": "Monthly SEO that puts you in front of people who are actively searching for what you sell.", "from": "₦100,000/mo" }
+  ],
+  "pricing": {
+    "starter": {
+      "label": "🟢 Starter",
+      "headline": "For small businesses testing the waters",
+      "sub": "Template-based. Fast turnaround. No custom madness. Cash and go.",
+      "ngn": "₦150,000 – ₦350,000",
+      "usd": "$200 – $500",
+      "features": [
+        "3–5 page website",
+        "Template-based design",
+        "Mobile responsive",
+        "Contact form",
+        "Basic SEO setup",
+        "Social media links",
+        "WhatsApp button",
+        "Delivery: 3–5 days"
+      ],
+      "waMessage": "Hi, I'm interested in the Starter Website package (₦150k–₦350k)"
+    },
+    "growth": {
+      "label": "🟡 Growth",
+      "headline": "Your main money maker tier",
+      "sub": "These clients want results, not just vibes. This is where you should live.",
+      "ngn": "₦400,000 – ₦900,000",
+      "usd": "$600 – $1,500",
+      "badge": "Best Value",
+      "features": [
+        "5–10 pages",
+        "Custom UI design",
+        "Speed optimization",
+        "Conversion-focused layout",
+        "WhatsApp lead funnel",
+        "Basic branding touch",
+        "Google Analytics",
+        "Delivery: 7–10 days"
+      ],
+      "waMessage": "Hi, I'm interested in the Growth Website package (₦400k–₦900k)"
+    },
+    "premium": {
+      "label": "🔴 Premium",
+      "headline": "Serious clients only",
+      "sub": "You're not building a website. You're building a money machine.",
+      "ngn": "₦1,000,000 – ₦3,000,000+",
+      "usd": "$2,000 – $7,000+",
+      "features": [
+        "Fully custom design",
+        "UX strategy included",
+        "Sales copywriting",
+        "Full funnel setup",
+        "Advanced SEO setup",
+        "Analytics & tracking",
+        "1–3 months support",
+        "Delivery: 14–21 days"
+      ],
+      "waMessage": "Hi, I'd like to discuss a Premium Website project (₦1M–₦3M+)"
+    },
+    "addons": [
+      { "name": "Website Maintenance", "price": "₦30k – ₦150k/month" },
+      { "name": "Monthly SEO",         "price": "₦100k – ₦500k/month" },
+      { "name": "Web Security",        "price": "₦50k – ₦200k/year" },
+      { "name": "Domain Resale",       "price": "2× – 5× markup" },
+      { "name": "E-Commerce Setup",    "price": "+₦150k – ₦600k" },
+      { "name": "App Development",     "price": "₦1.5M – ₦10M+" }
+    ]
+  }
+}
